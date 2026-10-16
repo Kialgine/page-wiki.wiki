@@ -1,13 +1,13 @@
 = Les différentes étapes de sa scolarité : =
 
-     - '''2015''' : Bac professionnel Système Electronique Numérique 
-     en spécialité Système Malveillance Incendie
+- '''2015''' : Bac professionnel Système Electronique Numérique 
+en spécialité Système Malveillance Incendie
 
-     - '''2015-2017''' : BTS Services Informatiques aux Organisations, 
-     en Solution Logicielles et Applications Métiers
+- '''2015-2017''' : BTS Services Informatiques aux Organisations, 
+en Solution Logicielles et Applications Métiers
 
-     - '''2017-2018''' : Licence Professionnelle Système Informatique et Logiciels, 
-     en Solution Logicielles et Applications Métiers
+- '''2017-2018''' : Licence Professionnelle Système Informatique et Logiciels, 
+en Solution Logicielles et Applications Métiers
 
-     - '''2019-2021''' : BAC+5 Expert en Système Informatique (Enregistré en titre RNCP), 
-     équivalent à un Master
+- '''2019-2021''' : BAC+5 Expert en Système Informatique (Enregistré en titre RNCP), 
+équivalent à un Master
