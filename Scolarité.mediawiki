@@ -1,4 +1,4 @@
-Les différentes étapes de sa scolarité : 
+= Les différentes étapes de sa scolarité : =
 
      - '''2015''' : Bac professionnel Système Electronique Numérique 
      en spécialité Système Malveillance Incendie
