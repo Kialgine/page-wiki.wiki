@@ -1,8 +1,10 @@
 = Sa formidable carrière professionnelle =
 
-- '''Juin 2014''', 1 Mois à Orange : Technicien réparateur en électronique à DULTEC
+- '''Juin 2014''', 1 Mois à Orange : 
+     Technicien réparateur en électronique à DULTEC
 
-- '''Mars-Avril 2015''', 2 Mois à Carpentras : Technicien en maintenance informatique, stage à Ordi Système
+- '''Mars-Avril 2015''', 2 Mois à Carpentras : 
+     Technicien en maintenance informatique, stage à Ordi Système
 
 - '''Mai-Juin 2016''', 2 Mois à Carpentras : Développeur Web, stage à Cirame
 
