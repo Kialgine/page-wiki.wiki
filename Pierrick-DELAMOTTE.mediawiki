@@ -1,1 +1,2 @@
-# Présentation
+= <u> ''Sa personne'' </u> =
+'''Pierrick DELAMOTTE''' est un Développeur BACKEND d'un age modeste de 29 ans chez @full et freelance dans ses heures perdu mais aussi professeur dans [https://iut.univ-amu.fr/fr/formations/bachelor-universitaire-de-technologie/but-informatique/but-info-aix l'IUT Informatique d'Aix-en-Provence]. Mais est aussi une personne passionnée par plus que l'informatique ! 
